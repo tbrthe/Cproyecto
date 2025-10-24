@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Creator Coin (CREATOR) — Neon Futurista</title>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* CSS completo */
+body {
+  margin: 0;
+  font-family: 'Montserrat', sans-serif;
+  background: #0d0d0d;
+  color: #fff;
+  scroll-behavior: smooth;
+}
+header.hero {
+  background: linear-gradient(135deg, #6b5bff, #ff4ec3);
+  text-align: center;
+  padding: 80px 20px;
+  box-shadow: 0 0 20px #ff4ec3;
+}
+header.hero h1 {
+  font-size: 3rem;
+  color: #fff;
+  text-shadow: 0 0 10px #6b5bff;
+}
+header.hero p {
+  font-size: 1.2rem;
+  color: #fff;
+}
+.cta {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 12px 24px;
+  background: #ff4ec3;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 8px;
+  box-shadow: 0 0 10px #ff4ec3;
+  transition: 0.3s;
+}
+.cta:hover {
+  box-shadow: 0 0 20px #6b5bff;
+}
+.section {
+  max-width: 900px;
+  margin: 60px auto;
+  padding: 20px;
+}
+.section.alt {
+  background: #111;
+}
+.icons {
+  display: flex;
+  gap: 20px;
+  margin-top: 20px;
+}
+.icon {
+  text-align: center;
+  font-size: 2rem;
+  padding: 10px;
+  background: #1a1a1a;
+  border-radius: 12px;
+  flex: 1;
+  transition: 0.3s;
+}
+.icon:hover {
+  box-shadow: 0 0 15px #ff4ec3;
+}
+.tokenomics-list, .roadmap-list {
+  list-style: none;
+  padding-left: 0;
+}
+.btn {
+  padding: 10px 18px;
+  background: #6b5bff;
+  border: none;
+  border-radius: 8px;
+  color: #fff;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.btn:hover {
+  box-shadow: 0 0 10px #ff4ec3;
+}
+.socials a {
+  display: inline-block;
+  margin-right: 15px;
+  color: #ff4ec3;
+  text-decoration: none;
+  transition: 0.3s;
+}
+.socials a:hover {
+  color: #6b5bff;
+}
+footer {
+  text-align: center;
+  padding: 20px;
+  font-size: 0.9rem;
+  color: #888;
+}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="hero-content">
+    <h1>Creator Coin (CREATOR)</h1>
+    <p>El token de los creadores digitales en Solana</p>
+    <a href="#join" class="cta">Únete a la Comunidad</a>
+  </div>
+</header>
+
+<section id="about" class="section">
+  <h2>¿Qué es CREATOR?</h2>
+  <p>Creator Coin es un token para artistas, músicos, diseñadores y creadores digitales. Recompensamos con airdrops reales y oportunidades únicas en la comunidad.</p>
+  <div class="icons">
+    <div class="icon">🎨<p>Arte</p></div>
+    <div class="icon">🎵<p>Música</p></div>
+    <div class="icon">💻<p>Digital</p></div>
+  </div>
+</section>
+
+<section id="tokenomics" class="section alt">
+  <h2>Tokenomics</h2>
+  <ul class="tokenomics-list">
+    <li>Supply total: 1,000,000,000 CREATOR</li>
+    <li>Founder: 85%</li>
+    <li>Comunidad / Airdrops: 10%</li>
+    <li>Liquidez: 5%</li>
+    <li>Mint Address: <span id="mintAddress">REEMPLAZAR_CON_TU_MINT</span></li>
+  </ul>
+</section>
+
+<section id="how-to-get" class="section">
+  <h2>Cómo conseguir CREATOR</h2>
+  <ol>
+    <li>Instala Phantom Wallet: <a href="https://phantom.app" target="_blank">phantom.app</a></li>
+    <li>Añade el token con la Mint Address</li>
+    <li>Únete a nuestra comunidad en Discord o Telegram</li>
+    <li>Participa en airdrops y concursos</li>
+  </ol>
+  <button id="connectWalletBtn" class="btn">Conectar Phantom</button>
+  <p id="walletAddress">No conectado</p>
+</section>
+
+<section id="community" class="section alt">
+  <h2>Comunidad</h2>
+  <div class="socials">
+    <a href="https://discord.com/invite/TU_DISCORD" target="_blank">Discord</a>
+    <a href="https://t.me/TU_TELEGRAM" target="_blank">Telegram</a>
+    <a href="https://twitter.com/TU_TWITTER" target="_blank">X / Twitter</a>
+  </div>
+</section>
+
+<section id="roadmap" class="section">
+  <h2>Roadmap</h2>
+  <ul class="roadmap-list">
+    <li>Mes 1: Token y landing, Discord, Airdrop #1</li>
+    <li>Mes 2: Concursos, CreatorPass NFT, evaluar pool de liquidez</li>
+    <li>Mes 3: CreatorHub, colaboraciones y partnerships</li>
+  </ul>
+</section>
+
+<section id="faq" class="section alt">
+  <h2>FAQ</h2>
+  <div class="faq-item">
+    <h3>¿Necesito comprar para participar?</h3>
+    <p>No, puedes ganar CREATOR participando en tareas y concursos.</p>
+  </div>
+  <div class="faq-item">
+    <h3>¿Es seguro?</h3>
+    <p>Sí, usamos Solana y nunca pedimos tu seed phrase.</p>
+  </div>
+</section>
+
+<footer>
+  <p>Creator Coin © 2025 • Movimiento de creadores digitales</p>
+  <p><a href="WHITEPAPER_LINK" target="_blank">Whitepaper</a></p>
+</footer>
+
+<script>
+// JS completo
+document.addEventListener("DOMContentLoaded", function(){
+  const connectBtn = document.getElementById("connectWalletBtn");
+  const walletAddressEl = document.getElementById("walletAddress");
+
+  connectBtn.addEventListener("click", async ()=>{
+    if(window.solana && window.solana.isPhantom){
+      try{
+        const resp = await window.solana.connect();
+        walletAddressEl.textContent = resp.publicKey.toString();
+        connectBtn.textContent = "Conectado ✓";
+      } catch(e){
+        walletAddressEl.textContent = "No conectado";
+      }
+    } else {
+      alert("Phantom no detectado. Instálalo en phantom.app");
+    }
+  });
+});
+</script>
+
+</body>
+</html>
